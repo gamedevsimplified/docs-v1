@@ -1,2 +1,3 @@
 # docs-v1
-v1 docs
+
+https://gamedevsimplified.github.io/docs-v1
